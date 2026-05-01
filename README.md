@@ -7,6 +7,13 @@
 "Kỷ nguyên di sản" - Một framework game pixel 2D đơn giản bằng JavaScript dành cho các trò chơi tiếp thị và thương hiệu với mạch truyện dẫn dắt. Dự án được thực hiện cùng với nhóm sinh viên Đại học Kinh tế TP.HCM (UEH) cho đồ án cuối khóa Sản phẩm Kỹ thuật số của họ.
 
 ## Download / Tải về
+To install, follow these steps for both Window & Mac
+
+### Step 1: Click on the file (any)
+![Character selection](installation-tutorial/step-1.png)
+
+### Step 2: Click install
+![Character selection](installation-tutorial/step-2.png)
 
 ### Windows
 - **[knds-heritage-game-1.0.0-arm64.exe](#)**
